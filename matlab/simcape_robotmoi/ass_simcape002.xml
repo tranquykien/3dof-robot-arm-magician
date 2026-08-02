@@ -1,0 +1,544 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="11/23/25||18:54:35" using="Simscape Multibody Link Version 7.4" from="SolidWorks 30.3.1"/>
+<ModelUnits mass="kilogram" length="millimeter"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="ass_simcape" uid="ass_simcape" version="180">
+<AssemblyFile name="ass_simcape.SLDASM" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="moi_002-1" uid="moi_002-1" entityUid="moi_002*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.1397797827563253 -0.073959091793745699 0.030864245691087273</Translation>
+</Transform>
+</Instance>
+<Instance name="moi_001-1" uid="moi_001-1" grounded="true" entityUid="moi_001*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.13977978275632597 -0.073959091793745768 0.030864245691336785</Translation>
+</Transform>
+</Instance>
+<Instance name="moi_004-1" uid="moi_004-1" entityUid="moi_004*:*Default">
+<Transform>
+<Rotation>-1.2490009027033011e-16 0.99999999999999989 0 0 0 0.99999999999999978 0.99999999999999989 1.2490009027033011e-16 0</Rotation>
+<Translation>-0.051802700475087858 -0.027749999999997721 0.14509999528735046</Translation>
+</Transform>
+</Instance>
+<Instance name="moi_003-1" uid="moi_003-1" entityUid="moi_003*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.13977978275632286 -0.073959091793746601 0.030864245691086593</Translation>
+</Transform>
+</Instance>
+<Instance name="moi_005-1" uid="moi_005-1" entityUid="moi_005*:*Default">
+<Transform>
+<Rotation>0.99999999999797684 0 2.01153090424688e-06 0 1 2.3474718353877853e-16 -2.01153090424688e-06 -2.347473241174704e-16 0.99999999999797684</Rotation>
+<Translation>-0.13978003265988972 -0.073959091793746795 0.030864724389565404</Translation>
+</Transform>
+</Instance>
+<Instance name="moi_006-1" uid="moi_006-1" entityUid="moi_006*:*Default">
+<Transform>
+<Rotation>0.99999999999999989 0 -1.3040059754221283e-08 0 1 -3.2487509001489251e-15 1.3040059754221283e-08 3.2487509010059771e-15 0.99999999999999989</Rotation>
+<Translation>-0.13977982875766098 -0.07395909179374649 0.030864174224273951</Translation>
+</Transform>
+</Instance>
+<Instance name="moi_007-1" uid="moi_007-1" entityUid="moi_007*:*Default">
+<Transform>
+<Rotation>0 -1 0 0 0 1 -1 0 0</Rotation>
+<Translation>0.29853911381765885 -0.054749999999999445 0.1617455190878295</Translation>
+</Transform>
+</Instance>
+<Instance name="moi_008-1" uid="moi_008-1" entityUid="moi_008*:*Default">
+<Transform>
+<Rotation>0.99999999999797673 -1.5810687821208336e-16 2.011530185701668e-06 1.5811336084096271e-16 1 -3.2227349137285591e-15 -2.011530185701668e-06 3.2227352317718365e-15 0.99999999999797673</Rotation>
+<Translation>-0.14187869600845837 -0.074093900229774468 0.031298414514612613</Translation>
+</Transform>
+</Instance>
+<Instance name="moi_009-1" uid="moi_009-1" entityUid="moi_009*:*Default">
+<Transform>
+<Rotation>0.99999999999797673 9.9836190146450991e-14 2.0115301902426073e-06 -9.9836190966948361e-14 1 4.0779677402243265e-16 -2.0115301902426073e-06 -4.0799759753381956e-16 0.99999999999797673</Rotation>
+<Translation>-0.13978003265955055 -0.073959091793612236 0.030865007829192867</Translation>
+</Transform>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Concentric name="Concentric1">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>moi_001-1</Uid>
+</InstancePath>
+<Position>0.11755788628943264 0.029209091793745715 0.062335754308313139</Position>
+<Axis>-1.2169200684379679e-15 -2.9774082732400765e-15 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>moi_002-1</Uid>
+</InstancePath>
+<Position>0.11755788628943264 0.029209091793747387 0.07733575430856314</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident2">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>moi_001-1</Uid>
+</InstancePath>
+<Position>0.11755788628943264 0.029209091793745701 0.06733575430831315</Position>
+<Axis>-1.2169200684379679e-15 -2.9774082732400765e-15 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>moi_002-1</Uid>
+</InstancePath>
+<Position>0.091751114462537448 0.058209091793747399 0.067335754308563145</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric2">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>moi_002-1</Uid>
+</InstancePath>
+<Position>0.13174398250453745 0.045209091793746679 0.10073575430856331</Position>
+<Axis>-1.1504731020027564e-16 1 3.6694112744910305e-15</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>moi_003-1</Uid>
+</InstancePath>
+<Position>0.13174398250453689 0.047209091793746348 0.1007357543085641</Position>
+<Axis>1.3283441648082773e-16 -1 -3.7262285363397107e-15</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident4">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>moi_002-1</Uid>
+</InstancePath>
+<Position>0.13174398250453745 0.011209091793745754 0.1007357543085632</Position>
+<Axis>-1.0482998278854645e-16 1 3.9609757338361327e-15</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>moi_003-1</Uid>
+</InstancePath>
+<Position>0.10774019063238956 0.011209091793746434 0.076739446777785061</Position>
+<Axis>0 -1 -3.6088549375914224e-15</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric3">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>moi_002-1</Uid>
+</InstancePath>
+<Position>0.097977081869737442 0.00020909179374738185 0.12423574973096317</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>moi_004-1</Uid>
+</InstancePath>
+<Position>0.01000000013470001 0.0099999995885000012 -0.033999999999999989</Position>
+<Axis>0 0 0.99999999999999978</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric4">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>moi_003-1</Uid>
+</InstancePath>
+<Position>0.27174398787128684 0.011209091793746351 0.10071399953775714</Position>
+<Axis>0 1 3.6088549375914224e-15</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>moi_005-1</Uid>
+</InstancePath>
+<Position>0.27174403518594237 0.011209091793750126 0.10071406746100883</Position>
+<Axis>0 -1 -2.4862280236720052e-16</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident5">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>moi_003-1</Uid>
+</InstancePath>
+<Position>0.27174398787128679 0.047209091793746369 0.10071399953775748</Position>
+<Axis>-1.3283441648082773e-16 1 3.7262285363397107e-15</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>moi_005-1</Uid>
+</InstancePath>
+<Position>0.22795561904475564 0.047209091793747493 0.090742119830002119</Position>
+<Axis>0 -1 -2.3474719749657578e-16</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric5">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>moi_004-1</Uid>
+</InstancePath>
+<Position>0.0099999980266999855 0.14999998441039994 -0.033999999999999989</Position>
+<Axis>0 0 0.99999999999999978</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>moi_005-1</Uid>
+</InstancePath>
+<Position>0.2379770666916376 0.052209091793747484 0.12423574762296052</Position>
+<Axis>0 -1 -2.3474719749657578e-16</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric6">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>moi_003-1</Uid>
+</InstancePath>
+<Position>0.27174398787128684 0.011209091793746351 0.10071399953775714</Position>
+<Axis>0 1 3.6088549375914224e-15</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>moi_006-1</Uid>
+</InstancePath>
+<Position>0.27174403518594042 0.01920909179374742 0.10071406746101325</Position>
+<Axis>-2.5065847265326783e-16 1 6.5540757425023837e-16</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric7">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>moi_005-1</Uid>
+</InstancePath>
+<Position>0.29176318054116968 0.011209091793750112 0.13060843860536428</Position>
+<Axis>0 -1 -2.4862280236720052e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>moi_007-1</Uid>
+</InstancePath>
+<Position>0.00027294298381838611 0.1465557032140587 0.020000000000000004</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric8">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>moi_006-1</Uid>
+</InstancePath>
+<Position>0.41174402583693992 0.019209091793747454 0.10071405601972105</Position>
+<Axis>-2.5065847265326783e-16 1 6.5540757425023837e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>moi_008-1</Uid>
+</InstancePath>
+<Position>0.41384269005769619 0.0093439002297749374 0.10028065355581378</Position>
+<Axis>0 1 6.8142318625089847e-16</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric9">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>moi_007-1</Uid>
+</InstancePath>
+<Position>0.00027294207101838386 0.0065557013465586955 0.019999999999999997</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>moi_008-1</Uid>
+</InstancePath>
+<Position>0.43386184662942412 0.0093439002297749096 0.13017503522866145</Position>
+<Axis>0 1 6.8142318625089847e-16</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Distance name="Distance1">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>moi_007-1</Uid>
+</InstancePath>
+<Position>0.00027294207101838386 0.0065557013465586955 0</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>moi_008-1</Uid>
+</InstancePath>
+<Position>0.40383628583063125 0.018343900229774932 0.090287064021888602</Position>
+<Axis>0 1 6.8142318625089847e-16</Axis>
+</ConstraintGeometry>
+</Distance>
+<Concentric name="Concentric10">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>moi_008-1</Uid>
+</InstancePath>
+<Position>0.49692874262392939 0.029293900229780151 0.099457160128142263</Position>
+<Axis>0.00064066516534925751 -9.5710714449085025e-16 0.99999979477405176</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>moi_009-1</Uid>
+</InstancePath>
+<Position>0.49482879707288108 0.029159091793666839 0.097890563002490702</Position>
+<Axis>-0.00064066516534459436 4.5235752196468578e-15 -0.99999979477405188</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident7">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>moi_008-1</Uid>
+</InstancePath>
+<Position>0.49692746129359872 0.029293900229780151 0.097457160538594156</Position>
+<Axis>-0.00064066516534925751 9.5710714449085025e-16 -0.99999979477405176</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>moi_009-1</Uid>
+</InstancePath>
+<Position>0.49482879707288108 0.029159091793666839 0.097890563002490702</Position>
+<Axis>0.00064066516534459436 -4.5235752196468578e-15 0.99999979477405188</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Distance name="Distance2">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>moi_006-1</Uid>
+</InstancePath>
+<Position>0.27174403518594042 0.017209091793747418 0.10071406746101325</Position>
+<Axis>2.5065847265326788e-16 -1 -6.5540757425023837e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>moi_003-1</Uid>
+</InstancePath>
+<Position>0.10774019063238956 0.016209091793746425 0.076739446777785075</Position>
+<Axis>0 1 3.6088549375914224e-15</Axis>
+</ConstraintGeometry>
+</Distance>
+<Distance name="Distance3">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>moi_004-1</Uid>
+</InstancePath>
+<Position>0.0099999980266999855 0.14999998441039994 -0.033999999999999989</Position>
+<Axis>0 0 -0.99999999999999978</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>moi_002-1</Uid>
+</InstancePath>
+<Position>0.14503250154416064 0.00020909179374738185 0.11391947915877375</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Distance name="Distance4">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>moi_005-1</Uid>
+</InstancePath>
+<Position>0.22795561904475536 0.011209091793750112 0.090742119830003451</Position>
+<Axis>0 1 2.4862280236720052e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>moi_007-1</Uid>
+</InstancePath>
+<Position>0.00027294207101838386 0.0065557013465586955 0</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Distance>
+<Parallel name="Parallel4">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>moi_001-1</Uid>
+</InstancePath>
+<Position>0.11755788628943264 0.029209091793745937 0.045335754308663039</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>moi_004-1</Uid>
+</InstancePath>
+<Position>0.020000000387794564 0.14998583527685494 -0.033999999999999989</Position>
+<Axis>0.99999999999999989 1.4870562874707587e-16 0</Axis>
+</ConstraintGeometry>
+</Parallel>
+<Parallel name="Parallel5">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>moi_004-1</Uid>
+</InstancePath>
+<Position>0.020000000387794564 0.14998583527685494 -0.033999999999999989</Position>
+<Axis>0.99999999999999989 1.4870562874707587e-16 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>moi_007-1</Uid>
+</InstancePath>
+<Position>-0.0097270578012816078 0.0065557013465586955 0.019999999999999997</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Parallel>
+</Constraints>
+</RootAssembly>
+<Assemblies>
+</Assemblies>
+<Parts>
+<Part name="moi_001" uid="moi_001*:*Default" version="142">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="moi_001.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.34274423714917662</Mass>
+<CenterOfMass>0.1151149447414339 0.030289875225162931 0.018022981604084345</CenterOfMass>
+<Inertia>0.00086103727922494106 0.00085685452027069208 0.001091717333316241 -1.1160896345340569e-06 2.574796265842236e-06 1.0068451678329149e-05</Inertia>
+</MassProperties>
+<GeometryFile name="moi_001_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="moi_002" uid="moi_002*:*Default" version="128">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="moi_002.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.18957487785171873</Mass>
+<CenterOfMass>0.11070857479052748 0.029367929236473484 0.097683625171097868</CenterOfMass>
+<Inertia>0.00041433618923296942 0.0001654734633723796 0.00048698050373948147 -8.4347918399591474e-08 -1.6962193324727486e-07 -7.6739866427625352e-07</Inertia>
+</MassProperties>
+<GeometryFile name="moi_002_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="moi_003" uid="moi_003*:*Default" version="111">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="moi_003.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.074703860678018236</Mass>
+<CenterOfMass>0.1948288706233918 0.028458505715302819 0.097816230905109935</CenterOfMass>
+<Inertia>2.0747700621399177e-05 0.00017086630222392813 0.00017805673418574058 1.6513051743457048e-07 1.3150705384869313e-06 -3.5489066542615788e-06</Inertia>
+</MassProperties>
+<GeometryFile name="moi_003_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="moi_004" uid="moi_004*:*Default" version="120">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="moi_004.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.054248467406765838</Mass>
+<CenterOfMass>0.013969378677720188 0.080000022531464765 -0.017000000000000001</CenterOfMass>
+<Inertia>0.00011927433026867943 6.2570809489545804e-06 0.00011507953983059711 0 0 9.7697832581017994e-12</Inertia>
+</MassProperties>
+<GeometryFile name="moi_004_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="moi_005" uid="moi_005*:*Default" version="106">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="moi_005.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.021979281019323064</Mass>
+<CenterOfMass>0.26606587162191808 0.029209091793748788 0.12195829658838163</CenterOfMass>
+<Inertia>1.2846559765907104e-05 9.203017136115604e-06 1.4921623404527685e-05 0 -3.4996978095407646e-08 0</Inertia>
+</MassProperties>
+<GeometryFile name="moi_005_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="moi_006" uid="moi_006*:*Default" version="111">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="moi_006.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.05427371336344998</Mass>
+<CenterOfMass>0.31507106494287768 0.029182654029080241 0.098539750946324764</CenterOfMass>
+<Inertia>6.8676311165499632e-06 0.00012140649463488958 0.00012010732935929999 -9.5783541702121676e-09 3.452195430193204e-07 4.27130331434401e-08</Inertia>
+</MassProperties>
+<GeometryFile name="moi_006_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="moi_007" uid="moi_007*:*Default" version="118">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="moi_007.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.032069927283171297</Mass>
+<CenterOfMass>-0.0036740027069682621 0.076555702349478019 0.01</CenterOfMass>
+<Inertia>6.8620419345482821e-05 1.678853941926242e-06 6.8161278114705988e-05 0 0 -4.518567752601674e-13</Inertia>
+</MassProperties>
+<GeometryFile name="moi_007_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="moi_008" uid="moi_008*:*Default" version="119">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="moi_008.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.087450313553492684</Mass>
+<CenterOfMass>0.46355504314969187 0.029326249299960926 0.10980005605921664</CenterOfMass>
+<Inertia>2.3307065998540894e-05 7.7964066750053213e-05 7.6771318124105211e-05 1.373476861380922e-08 -7.7645334805666365e-06 3.7484767025971416e-08</Inertia>
+</MassProperties>
+<GeometryFile name="moi_008_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="moi_009" uid="moi_009*:*Default" version="111">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="moi_009.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.018262187716948677</Mass>
+<CenterOfMass>0.49481617453452903 0.029153441440057559 0.08561340403897727</CenterOfMass>
+<Inertia>2.3930627887903755e-06 2.4429794111062862e-06 3.4842328934527444e-06 -2.76426209116867e-10 4.6642085018884346e-10 1.2349466843596749e-10</Inertia>
+</MassProperties>
+<GeometryFile name="moi_009_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>

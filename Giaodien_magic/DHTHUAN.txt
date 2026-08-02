@@ -1,0 +1,62 @@
+function [T04, P_EE] = DHTHUAN(the1, the2, the3)
+    %% Thong so chieu dai khop (Hard-coded theo bai toan)
+    l1 = 14;
+    l2 = 14;
+    l3 = 6.6;
+    d1 = 1.6;
+    l4 = 2.55;
+
+    %% Bang DH (Modified DH parameters)
+    % Cot 1: a, Cot 2: alpha, Cot 3: d, Cot 4: theta
+    DH = [
+        0       0       0       the1;
+        d1      pi/2    0       the2;
+        l1      0       0       the3;
+        l2      0       0      -(the2+the3)
+    ];
+
+    %% Tinh ma tran T
+    T = eye(4);
+    
+    % Vong lap tinh tung ma tran chuyen doi
+    for i = 1:4
+        the = DH(i,4);
+        d   = DH(i,3);
+        a   = DH(i,1);
+        anp = DH(i,2); % alpha
+
+        % Cong thuc Modified DH Matrix
+        T_i_1_i = [
+            cos(the)             -sin(the)            0           a;
+            sin(the)*cos(anp)     cos(the)*cos(anp)   -sin(anp)   -sin(anp)*d;
+            sin(the)*sin(anp)     cos(the)*sin(anp)    cos(anp)    cos(anp)*d;
+            0                     0                    0           1
+        ];
+
+        % Nhan tich luy: T_0i = T_0(i-1) * T_(i-1)i
+        T = T * T_i_1_i;
+    end
+    
+    T04 = T;
+
+    %% Vi tri EE (End-Effector) trong khau 4
+    % Ban dang tinh l3 la do dai dung cu gan them vao khop cuoi
+    P_EE_4 = [1, 0, 0, l3; 0, 1, 0, -l4; 0, 0, 1, 0; 0, 0, 0, 1];
+
+    %% Vi tri P_EE trong base frame
+    P_EE = T04 * P_EE_4;
+end
+%  [T04, P_EE] = DHTHUAN(deg2rad(0),deg2rad(90), deg2rad(-90))
+// T01 = [C1, -S1, 0, 0; S1, C1, 0, 0; 0, 0, 1, 0; 0, 0, 0, 1];
+T12 = [C2, -S2, 0, d1; 0, 0, -1, 0; S2, C2, 0, 0; 0, 0, 0, 1];
+T23 = [C3, -S3, 0, l1; S3, C3, 0, 0; 0, 0, 1, 0; 0, 0, 0, 1];
+T34 = [C23, S23, 0, l2; -S23, C23, 0, 0; 0, 0, 1, 0; 0, 0, 0, 1];
+T04 = [C1,0,S1,C1(d1+l1C2+l2C23);
+       S1,0,-C1,S1(d1+l1C2+l2C23);
+       0,1,0, l1S2+l2S23;
+       0,0,0,1];
+P_EE = T04 * P_EE_4;
+P_EE = [C1*(d1+l1C2+l2C23+l3);
+        S1*(d1+l1C2+l2C23+l3);
+        l1S2+l2S23-l4;
+        1]
